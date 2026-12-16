@@ -1,103 +1,38 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8dce9">
 <title>＝LOVE 現場ログ 2026</title>
 <style>
-:root{--pink:#f3a9c8;--deep:#b84f80;--ink:#342b32;--muted:#857781;--bg:#fff8fb;--line:#f0dce6}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fff0f6, var(--bg) 260px);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
-main{max-width:850px;margin:auto;padding:24px 16px 60px}.hero{text-align:center;padding:24px 10px 20px}.eyebrow{letter-spacing:.22em;color:var(--deep);font-size:12px;font-weight:700}.hero h1{font-size:clamp(27px,6vw,42px);margin:9px 0 8px}.hero p{color:var(--muted);margin:0;line-height:1.7}
-.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;margin:14px 0;box-shadow:0 5px 18px #8f42600b}
-label{display:block;font-size:12px;color:var(--muted);margin:0 0 6px}input,select,button{font:inherit}input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-width:0}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:10px}
-button{border:0;border-radius:10px;padding:11px 14px;background:var(--deep);color:white;font-weight:700;cursor:pointer}button.secondary{background:#f8e7ef;color:var(--deep);border:1px solid var(--line)}button.small{padding:7px 10px;font-size:12px}
-.hint{font-size:12px;color:var(--muted);line-height:1.7}.events{display:grid;gap:8px}.event{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px;background:white;cursor:pointer}.event.done{background:#fff0f6;border-color:#e8a6c3}.check{width:24px;height:24px;border:1.5px solid #d9b5c6;border-radius:7px;display:grid;place-items:center;flex:none;color:white}.done .check{background:var(--deep);border-color:var(--deep)}.event strong{display:block;font-size:14px}.meta{font-size:11px;color:var(--muted);margin-top:3px}.event .tag{margin-left:auto;font-size:10px;background:#f8e7ef;color:var(--deep);padding:4px 7px;border-radius:99px;white-space:nowrap}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}.stat{background:#fff5f9;border-radius:13px;padding:14px}.num{font-size:30px;font-weight:800;color:var(--deep)}.stat small{display:block;color:var(--muted)}
-.actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{flex:1}.empty{text-align:center;color:var(--muted);padding:24px}
-footer{text-align:center;font-size:11px;color:var(--muted);line-height:1.8;margin-top:25px}
-@media(max-width:560px){.row,.filters{grid-template-columns:1fr 1fr}.filters .wide{grid-column:1/-1}.panel{padding:14px}.event{padding:10px}.event .tag{display:none}}
+:root{--pink:#f8dce9;--deep:#b94d7a;--ink:#493642}*{box-sizing:border-box}body{margin:0;background:#fff6fa;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif}header{background:linear-gradient(135deg,#f7d7e6,#fff0f6);padding:28px 18px 22px;text-align:center;border-bottom:1px solid #f0c8da}h1{font-size:24px;margin:0 0 7px}header p{margin:0;font-size:13px}main{max-width:850px;margin:auto;padding:16px}.panel{background:white;border:1px solid #f0d8e3;border-radius:16px;padding:15px;margin:0 0 14px;box-shadow:0 3px 12px #8d456010}label{display:block;font-size:13px;font-weight:700;margin:10px 0 5px}input,select,button{font:inherit}input,select{width:100%;padding:11px;border:1px solid #e6cbd8;border-radius:10px;background:#fff}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}button{border:0;border-radius:10px;padding:11px 14px;background:var(--deep);color:white;font-weight:700;cursor:pointer}.secondary{background:#f5e5ed;color:#70455a}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.event{padding:13px 0;border-bottom:1px solid #f3e3ea}.event:last-child{border:0}.event strong{display:block}.meta{font-size:12px;color:#8a6d7b;margin-top:4px}.member{display:inline-block;background:#fae8f0;border-radius:99px;padding:3px 8px;margin:6px 4px 0 0;font-size:11px}.empty,.small{color:#8a6d7b;font-size:12px}.empty{padding:15px 0}h2{font-size:18px;margin:0 0 8px}select[multiple]{min-height:120px}button:active{opacity:.8}@media(max-width:520px){.row{grid-template-columns:1fr}}
 </style>
 </head>
-<body><main>
-<header class="hero"><div class="eyebrow">＝LOVE · MY LIVE LOG</div><h1>＝LOVE 現場ログ 2026</h1><p>行った現場にチェックを入れて、<br>あなたの1年を1枚の画像に。</p></header>
-<section class="panel"><div class="row">
-<div><label for="nickname">なまえ</label><input id="nickname" placeholder="ここに書く"></div>
-<div><label for="oshi">推しメン</label><select id="oshi"><option value="">選択してください</option></select></div>
-</div><p class="hint">名前・推しメン・チェック状況は、このブラウザ内に保存されます。</p></section>
-<section class="panel"><div class="filters">
-<div class="wide"><label for="q">イベント名・会場で検索</label><input id="q" placeholder="例：生誕、幕張"></div>
-<div><label for="kind">種類</label><select id="kind"><option value="">すべて</option><option>ライブ</option><option>握手会・お話し会</option><option>リリースイベント</option><option>オンライン特典会</option><option>撮影会</option><option>公開収録</option><option>その他</option></select></div>
-<div><label for="month">月</label><select id="month"><option value="">すべて</option></select></div>\n<div class="wide"><label for="performer">出演メンバー</label><select id="performer"><option value="">全メンバー</option></select></div>
-</div><p class="hint">行った公演を押すとチェックが付きます。もう一度押すと外れます。</p>\n<label style="display:flex;align-items:center;gap:8px;margin-top:8px"><input id="showDetails" type="checkbox" checked style="width:auto"> 出演メンバーと公式出典を表示</label></section>
-<section class="panel"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><strong>2026年の現場</strong><span class="hint" id="shown"></span></div><div class="events" id="events"></div></section>
-<section class="panel"><strong>マイリザルト</strong><div class="stats" style="margin:12px 0"><div class="stat"><span class="num" id="count">0</span><small>現場</small></div><div class="stat"><span class="num" id="days">0</span><small>参加日</small></div></div><div class="actions"><button id="result">リザルト画像を作る</button><button class="secondary" id="export">記録をJSONで保存</button></div><div class="actions" style="margin-top:8px"><button class="secondary" id="copy">投稿文をコピー</button><button class="secondary" id="reset">チェックをリセット</button></div><p class="hint">画像は下に生成されます。長押し／右クリックで保存できます。</p><div id="resultArea" style="margin-top:14px"></div></section>
-<section class="panel"><strong>現場を追加</strong><p class="hint">一覧にないイベントは自分で追加できます。</p><div class="row"><div><label>日付</label><input type="date" id="newDate" value="2026-12-16"></div><div><label>種類</label><select id="newKind"><option>ライブ</option><option>握手会・お話し会</option><option>リリースイベント</option><option>オンライン特典会</option><option>撮影会</option><option>公開収録</option><option>その他</option></select></div></div><div style="margin:10px 0"><label>イベント名・会場</label><input id="newTitle" placeholder="例：〇〇公演／会場名"></div><button id="add">現場を追加</button></section>
-<footer>ファンが個人で作成した非公式ページです。＝LOVEおよび運営会社とは関係ありません。<br>2026年の公式HPで確認できたライブ・イベント・握手会／特典会（オンラインを含む）を初期登録しています。各項目の「公式」から告知を確認できます。メディア出演・雑誌発売・通常のリリース情報・誕生日は、現場ログの対象外として除いています。</footer>
+<body>
+<header><h1>＝LOVE 現場ログ 2026</h1><p>ライブ・イベントの予定と参加記録をまとめよう ♡</p></header>
+<main>
+<section class="panel"><div class="row"><div><label for="nickname">なまえ</label><input id="nickname" placeholder="なまえを入力"></div><div><label for="oshi">おしメン</label><select id="oshi"><option value="">えらんでね</option></select></div></div><div class="toolbar"><button id="saveProfile">プロフィールを保存</button><span class="small" id="saved"></span></div></section>
+<section class="panel"><h2>現場を追加</h2><label for="eventName">イベント名</label><input id="eventName" placeholder="例：個別お話し会"><div class="row"><div><label for="eventDate">日付</label><input id="eventDate" type="date"></div><div><label for="eventPlace">会場</label><input id="eventPlace" placeholder="会場・場所"></div></div><label for="eventMembers">出演メンバー（複数選択可）</label><select id="eventMembers" multiple size="5"></select><div class="toolbar"><button id="addEvent">現場を追加する</button><button class="secondary" id="export">データを書き出す</button><button class="secondary" id="importBtn">データを読み込む</button><input id="importFile" type="file" accept="application/json" hidden></div><p class="small">追加した予定や参加記録は、この端末のブラウザに保存されます。</p></section>
+<section class="panel"><h2>現場一覧 <span id="count" class="small"></span></h2><div class="row"><div><label for="search">キーワード検索</label><input id="search" placeholder="イベント名・会場"></div><div><label for="memberFilter">メンバーで絞り込み</label><select id="memberFilter"><option value="">すべて</option></select></div></div><div id="events"></div></section>
+<p class="small" style="text-align:center">＝LOVE 現場ログ 2026 ・ 個人用記録ツール</p>
 </main>
 <script>
 const members=["大谷映美里","大場花菜","音嶋莉沙","齋藤樹愛羅","佐々木舞香","髙松瞳","瀧脇笙古","野口衣織","諸橋沙夏","山本杏奈"];
-const seed=[
-["2026-01-24","LAWSON 50th Anniversary presents ＝LOVE・≠ME・≒JOY Special LIVE","Kアリーナ横浜","ライブ","https://equal-love.jp/schedule/detail/10308"],
-["2026-02-11","20thシングル発売記念スペシャルリリースイベント","幕張メッセ 1ホール","リリースイベント","https://equal-love.jp/schedule/detail/11134"],
-["2026-02-28","20thシングル発売記念 個別お話し会","幕張メッセ 9ホール","握手会・お話し会","https://equal-love.jp/news/detail/11118"],
-["2026-03-04","20thシングル発売記念スペシャルリリースイベント","ららぽーと名古屋みなとアクルス","リリースイベント","https://equal-love.jp/schedule/detail/11131"],
-["2026-03-07","CDTVライブ！ライブ！春の大感謝祭2026","Kアリーナ横浜","ライブ","https://equal-love.jp/schedule/detail/11021"],
-["2026-03-15","20thシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11124"],
-["2026-03-22","オフィシャルカレンダーブック発売記念オンラインサイン会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/11298"],
-["2026-03-29","20thシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11124"],
-["2026-04-18","8周年ツアー FINAL in 横浜スタジアム DAY1","横浜スタジアム","ライブ","https://equal-love.jp/news/detail/10932"],
-["2026-04-19","8周年ツアー FINAL in 横浜スタジアム DAY2","横浜スタジアム","ライブ","https://equal-love.jp/news/detail/10932"],
-["2026-04-26","20thシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11124"],
-["2026-05-03","20thシングル発売記念 個別お話し会","幕張メッセ 9ホール","握手会・お話し会","https://equal-love.jp/news/detail/11118"],
-["2026-05-12","8th ANNIVERSARY PREMIUM TOUR 映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11352"],
-["2026-05-16","20thシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11124"],
-["2026-06-20","STADIUM LIVE「Beyond “KYUN”♡」 DAY1","MUFGスタジアム（国立競技場）","ライブ","https://equal-love.jp/schedule/detail/11142"],
-["2026-06-21","STADIUM LIVE「Beyond “KYUN”♡」 DAY2","MUFGスタジアム（国立競技場）","ライブ","https://equal-love.jp/schedule/detail/11142"],
-["2026-06-28","21stシングル発売記念 個別お話し会","幕張メッセ 7ホール","握手会・お話し会","https://equal-love.jp/news/detail/11646"],
-["2026-07-12","BEAT AX -SUMMER EDITION 2026-","Kアリーナ横浜","ライブ","https://equal-love.jp/schedule/detail/11505"],
-["2026-07-26","21stシングル発売記念スペシャルリリースイベント","パシフィコ横浜 Cホール","リリースイベント","https://equal-love.jp/schedule/detail/11631"],
-["2026-07-28","アイ＝ラブ！げーみんぐ サマフェス公開収録2026","六本木ヒルズアリーナ","公開収録","https://equal-love.jp/news/detail/11757"],
-["2026-08-10","21stシングル発売記念スペシャルリリースイベント","幕張メッセ 11ホール","リリースイベント","https://equal-love.jp/news/detail/11630"],
-["2026-08-11","21stシングル発売記念 個別お話し会","幕張メッセ 9ホール","握手会・お話し会","https://equal-love.jp/news/detail/11646"],
-["2026-08-16","21stシングル発売記念スペシャルリリースイベント vol.2","すみだ産業会館 サンライズホール","リリースイベント","https://equal-love.jp/schedule/detail/11706"],
-["2026-08-19","21stシングル発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11758"],
-["2026-08-20","21stシングル発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11758"],
-["2026-09-05","21stシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11589"],
-["2026-09-06","21stシングル発売記念 個別お話し会","東京ビッグサイト 南1ホール","握手会・お話し会","https://equal-love.jp/news/detail/11646"],
-["2026-09-07","8周年ツアー FINAL 映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11857"],
-["2026-09-12","21stシングル発売記念 ツーショット撮影会","幕張メッセ 3ホール","撮影会","https://equal-love.jp/schedule/detail/11651"],
-["2026-09-19","ROCK IN JAPAN FESTIVAL 2026","千葉市蘇我スポーツ公園","ライブ","https://equal-love.jp/news/detail/11495"],
-["2026-09-20","8周年ツアー FINAL 映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/11860"],
-["2026-09-25","8周年ツアー FINAL 映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/11860"],
-["2026-10-03","21stシングル発売記念 個別お話し会","東京ビッグサイト 南2ホール","握手会・お話し会","https://equal-love.jp/schedule/detail/11649"],
-["2026-10-10","STARフェス","ぴあアリーナMM","ライブ","https://equal-love.jp/schedule/detail/11866"],
-["2026-10-15","9周年コンサート DAY1","TOYOTA ARENA TOKYO","ライブ","https://equal-love.jp/news/detail/11616"],
-["2026-10-16","9周年コンサート DAY2","TOYOTA ARENA TOKYO","ライブ","https://equal-love.jp/news/detail/11616"],
-["2026-11-01","21stシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11589"],
-["2026-11-03","マヂラブ・野口衣織のマヂでラブになるTV 公開収録","武蔵野市民文化会館 大ホール","公開収録","https://equal-love.jp/schedule/detail/11846"],
-["2026-11-14","諸橋沙夏 2nd Solo concert ～ Serenade For You ～","さいたま市文化センター 大ホール","ライブ","https://equal-love.jp/news/detail/12245"],
-["2026-11-15","21stシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/11593"],
-["2026-11-17","STADIUM LIVE「Beyond “KYUN”♡」映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/12288"],
-["2026-11-21","STADIUM LIVE「Beyond “KYUN”♡」映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/12289"],
-["2026-11-21","21stシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11589"],
-["2026-11-22","21stシングル発売記念 オンライン個別お話し会","オンライン","オンライン特典会","https://equal-love.jp/news/detail/11589"],
-["2026-11-24","STADIUM LIVE「Beyond “KYUN”♡」映像商品発売記念 オンライン個別サイン会","オンライン","オンライン特典会","https://equal-love.jp/schedule/detail/12288"]
-].map((x,i)=>({id:"s"+i,date:x[0],title:x[1],place:x[2],kind:x[3],url:x[4],
-members:x[1].includes("諸橋沙夏 2nd Solo")?["諸橋沙夏"]:members}));
-let data=JSON.parse(localStorage.getItem("loveLog2026")||"null")||{name:"",oshi:"",checked:[],extra:[]};
-const $=id=>document.getElementById(id);members.forEach(m=>$("oshi").add(new Option(m,m)));members.forEach(m=>$("performer").add(new Option(m,m)));
-for(let i=1;i<=12;i++)$("month").add(new Option(i+"月",String(i).padStart(2,"0")));
-$("nickname").value=data.name;$("oshi").value=data.oshi;
-const all=()=>[...seed,...data.extra].sort((a,b)=>a.date.localeCompare(b.date));
-function save(){data.name=$("nickname").value;data.oshi=$("oshi").value;localStorage.setItem("loveLog2026",JSON.stringify(data));}
-function render(){save();let q=$("q").value.toLowerCase(),k=$("kind").value,m=$("month").value,who=$("performer").value;let list=all().filter(e=>(!q||(e.title+e.place).toLowerCase().includes(q))&&(!k||e.kind===k)&&(!m||e.date.slice(5,7)===m)&&(!who||(e.members||members).includes(who)));$("shown").textContent=list.length+"件";$("events").innerHTML=list.length?"":"<div class='empty'>条件に合う現場がありません。</div>";list.forEach(e=>{let done=data.checked.includes(e.id),d=new Date(e.date+"T00:00:00");let el=document.createElement("div");el.className="event"+(done?" done":"");let detail=$("showDetails").checked?`<div class="meta">出演メンバー：${(e.members||members).map(escapeHtml).join("・")}</div><div class="meta">${e.url?`出典：<a href="${e.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">＝LOVE公式HP</a>`:"公式出典未登録"}</div>`:"";el.innerHTML=`<div class="check">${done?"✓":""}</div><div><strong>${d.getMonth()+1}/${d.getDate()}（${"日月火水木金土"[d.getDay()]}） ${escapeHtml(e.title)}</strong><div class="meta">${escapeHtml(e.place)} ・ ${escapeHtml(e.kind)}</div>${detail}</div><span class="tag">${escapeHtml(e.kind)}</span>`;el.onclick=()=>{data.checked=done?data.checked.filter(x=>x!==e.id):[...data.checked,e.id];render()};$("events").append(el)});let selected=all().filter(e=>data.checked.includes(e.id));$("count").textContent=selected.length;$("days").textContent=new Set(selected.map(e=>e.date)).size;}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-["nickname","oshi","q","kind","month","performer","showDetails"].forEach(id=>$(id).addEventListener(id==="nickname"||id==="oshi"?"change":"input",render));
-$("add").onclick=()=>{let date=$("newDate").value,title=$("newTitle").value.trim();if(!date||!title)return alert("日付とイベント名を入力してください");data.extra.push({id:"x"+Date.now(),date,title,place:"",kind:$("newKind").value,members:members});$("newTitle").value="";render()};
-$("reset").onclick=()=>{if(confirm("チェックをすべて外しますか？")){data.checked=[];render()}};
-$("export").onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="equal-love-genba-2026.json";a.click();URL.revokeObjectURL(a.href)};
-function postText(){let s=all().filter(e=>data.checked.includes(e.id));return `＝LOVE 現場ログ 2026\\n${data.name||" "}／推し：${data.oshi||"未設定"}\\n${s.length}現場 ${new Set(s.map(e=>e.date)).size}日\\n#イコラブ #イコラブ現場ログ`;}
-$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(postText());alert("投稿文をコピーしました")}catch(e){prompt("コピーしてください",postText())}};
-$("result").onclick=()=>{let c=document.createElement("canvas");c.width=1080;c.height=1350;let x=c.getContext("2d");let g=x.createLinearGradient(0,0,1080,1350);g.addColorStop(0,"#fff0f6");g.addColorStop(1,"#f9d9e8");x.fillStyle=g;x.fillRect(0,0,1080,1350);x.fillStyle="#a94270";x.textAlign="center";x.font="bold 44px sans-serif";x.fillText("＝LOVE 現場ログ 2026",540,150);x.font="32px sans-serif";x.fillText(data.name||"MY LIVE LOG",540,220);x.font="bold 120px sans-serif";x.fillText($("count").textContent,540,430);x.font="32px sans-serif";x.fillText("現場",540,490);x.font="bold 74px sans-serif";x.fillText($("days").textContent+"日",540,610);x.font="30px sans-serif";x.fillText("推し："+(data.oshi||"未設定"),540,700);let s=all().filter(e=>data.checked.includes(e.id));x.font="24px sans-serif";x.textAlign="left";s.slice(0,14).forEach((e,i)=>x.fillText(e.date.slice(5).replace("-","/")+"  "+e.title,110,810+i*34));x.textAlign="center";x.font="22px sans-serif";x.fillText("#イコラブ現場ログ",540,1260);let img=document.createElement("img");img.style.width="100%";img.style.borderRadius="12px";img.src=c.toDataURL("image/png");$("resultArea").replaceChildren(img);let a=document.createElement("a");a.href=img.src;a.download="equal-love-genba-2026.png";a.textContent="画像を保存";a.style.display="inline-block";a.style.marginTop="10px";a.style.color="#b84f80";$("resultArea").append(a);};
+const $=id=>document.getElementById(id);
+for(const m of members){$("oshi").add(new Option(m,m));$("eventMembers").add(new Option(m,m));$("memberFilter").add(new Option(m,m));}
+let events=[];try{events=JSON.parse(localStorage.getItem("el2026-events")||"[]");}catch{events=[];}
+$("nickname").value=localStorage.getItem("el2026-name")||"";$("oshi").value=localStorage.getItem("el2026-oshi")||"";
+function save(){localStorage.setItem("el2026-events",JSON.stringify(events));render();}
+$("saveProfile").onclick=()=>{localStorage.setItem("el2026-name",$("nickname").value);localStorage.setItem("el2026-oshi",$("oshi").value);$("saved").textContent="保存したよ！";};
+$("addEvent").onclick=()=>{if(!$("eventName").value.trim()||!$("eventDate").value){alert("イベント名と日付を入力してね");return;}events.push({id:Date.now(),name:$("eventName").value.trim(),date:$("eventDate").value,place:$("eventPlace").value.trim(),members:[...$("eventMembers").selectedOptions].map(o=>o.value),done:false});$("eventName").value="";$("eventDate").value="";$("eventPlace").value="";save();};
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function render(){const q=$("search").value.toLowerCase(),m=$("memberFilter").value;const list=events.filter(e=>(e.name+e.place).toLowerCase().includes(q)&&(!m||(e.members||[]).includes(m))).sort((a,b)=>a.date.localeCompare(b.date));$("count").textContent=`${list.length}件`;$ ("events").innerHTML=list.length?list.map(e=>`<div class="event"><strong>${esc(e.name)}</strong><div class="meta">${esc(e.date)}　${esc(e.place||"会場未入力")}</div><div>${(e.members||[]).map(x=>`<span class="member">${esc(x)}</span>`).join("")}</div><div class="toolbar"><button class="secondary" onclick="toggleDone(${Number(e.id)})">${e.done?"参加済み ✓":"参加した！"}</button><button class="secondary" onclick="removeEvent(${Number(e.id)})">削除</button></div></div>`).join(""):'<div class="empty">まだ現場がないよ。「現場を追加」から登録してね。</div>';}
+window.toggleDone=id=>{const e=events.find(x=>x.id===id);if(e){e.done=!e.done;save();}};window.removeEvent=id=>{if(confirm("この現場を削除する？")){events=events.filter(x=>x.id!==id);save();}};
+$("search").oninput=render;$("memberFilter").onchange=render;
+$("export").onclick=()=>{const a=document.createElement("a"),b=new Blob([JSON.stringify(events,null,2)],{type:"application/json"});a.href=URL.createObjectURL(b);a.download="equal-love-genba-data.json";a.click();URL.revokeObjectURL(a.href);};
+$("importBtn").onclick=()=>$("importFile").click();$("importFile").onchange=async e=>{try{const f=e.target.files[0];if(!f)return;const data=JSON.parse(await f.text());if(!Array.isArray(data))throw Error();events=data;save();alert("読み込んだよ！");}catch{alert("ファイルを読み込めなかったよ");}e.target.value="";};
 render();
-</script></body></html>
+</script>
+</body>
+</html>
